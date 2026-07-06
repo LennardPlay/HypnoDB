@@ -11,7 +11,10 @@ const __dirname = path.dirname(__filename);
 const DATA_FILE = path.join(__dirname, '../frontend/public/data.json');
 
 const creators = [
-    'ChaosDoll'
+    'ChaosDoll',
+    'ScarletVelira',
+    'kinky_-cleo',
+    'MommySammys'
     // Add more here later
 ];
 
@@ -140,7 +143,7 @@ async function main() {
 
         // To build the PoC, we will scrape maximum 15 links per run
         // to not take too much time in testing. In real prod we do all.
-        const linksToScrape = links.slice(0, 15);
+        const linksToScrape = links.slice(0, 50);
 
         for (const link of linksToScrape) {
             const parts = link.split('/');
