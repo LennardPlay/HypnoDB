@@ -49,7 +49,7 @@ jobs:
           git config --global user.email 'github-actions[bot]@users.noreply.github.com'
           git add frontend/public/data.json
           git commit -m "Automated data scrape [skip ci]" || echo "No changes to commit"
-          # NOTE: git push removed here to bypass sandbox rules, but required in real env
+          git push || echo "No changes to push"
 
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
