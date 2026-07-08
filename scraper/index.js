@@ -11,7 +11,8 @@ const __dirname = path.dirname(__filename);
 const DATA_FILE = path.join(__dirname, '../frontend/public/data.json');
 
 const creators = [
-    'ChaosDoll'
+    'ChaosDoll',
+    'kinky_-cleo'
     // Add more here later
 ];
 
